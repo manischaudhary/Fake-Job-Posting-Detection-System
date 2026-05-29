@@ -1,0 +1,248 @@
+/* ---------- Main Background ---------- */
+
+.stApp {
+    background: linear-gradient(
+        to bottom right,
+        #f8fafc,
+        #eef2ff
+    );
+}
+
+
+/* ---------- Main Container ---------- */
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1350px;
+}
+
+
+/* ---------- Header ---------- */
+
+.main-title {
+    font-size: 46px;
+    font-weight: 800;
+    color: #111827;
+    letter-spacing: -1px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #6b7280;
+    margin-bottom: 28px;
+}
+
+
+/* ---------- Cards ---------- */
+
+.section-card {
+    background: rgba(255, 255, 255, 0.80);
+    backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255,255,255,0.4);
+
+    border-radius: 22px;
+
+    padding: 25px;
+
+    box-shadow:
+        0 8px 30px rgba(0,0,0,0.08);
+
+    margin-bottom: 20px;
+
+    transition: 0.3s ease;
+}
+
+.section-card:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,0.12);
+}
+
+
+/* ---------- Buttons ---------- */
+
+.stButton > button {
+    width: 100%;
+    border-radius: 14px !important;
+
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    ) !important;
+
+    color: white !important;
+
+    border: none !important;
+
+    padding: 14px !important;
+
+    font-size: 16px !important;
+    font-weight: 600 !important;
+
+    transition: 0.3s ease;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 20px rgba(59,130,246,0.25);
+}
+
+
+/* ---------- Inputs ---------- */
+
+.stTextInput input,
+.stTextArea textarea {
+    border-radius: 14px !important;
+
+    border: 1px solid #d1d5db !important;
+
+    padding: 12px !important;
+
+    background: white !important;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border: 2px solid #2563eb !important;
+
+    box-shadow: none !important;
+}
+
+
+/* ---------- Metrics ---------- */
+
+[data-testid="metric-container"] {
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    border: 1px solid #e5e7eb;
+
+    box-shadow:
+        0 4px 18px rgba(0,0,0,0.06);
+}
+
+
+/* ---------- Sidebar ---------- */
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(
+        to bottom,
+        #111827,
+        #1e293b
+    );
+
+    border-right:
+        1px solid rgba(255,255,255,0.1);
+}
+
+section[data-testid="stSidebar"] * {
+    color: white !important;
+}
+
+
+/* ---------- Tabs ---------- */
+
+.stTabs [role="tablist"] {
+    gap: 10px;
+}
+
+.stTabs [role="tab"] {
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 12px 18px;
+
+    border: 1px solid #e5e7eb;
+
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    ) !important;
+
+    color: white !important;
+}
+
+
+/* ---------- Risk Boxes ---------- */
+
+.risk-high {
+    background: linear-gradient(
+        135deg,
+        #fef2f2,
+        #fee2e2
+    );
+
+    color: #991b1b;
+
+    padding: 18px;
+
+    border-radius: 16px;
+
+    font-weight: 700;
+
+    border-left: 5px solid #dc2626;
+}
+
+.risk-medium {
+    background: linear-gradient(
+        135deg,
+        #fffbeb,
+        #fef3c7
+    );
+
+    color: #92400e;
+
+    padding: 18px;
+
+    border-radius: 16px;
+
+    font-weight: 700;
+
+    border-left: 5px solid #f59e0b;
+}
+
+.risk-low {
+    background: linear-gradient(
+        135deg,
+        #ecfdf5,
+        #dcfce7
+    );
+
+    color: #166534;
+
+    padding: 18px;
+
+    border-radius: 16px;
+
+    font-weight: 700;
+
+    border-left: 5px solid #22c55e;
+}
+
+
+/* ---------- Scrollbar ---------- */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 12px;
+}
